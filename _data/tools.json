@@ -5666,6 +5666,14 @@
     "url": "https://catsafecheck.com/tools/universal-lookup"
   },
   {
+    "name": "PawNameHub Pet Name Generator",
+    "url": "https://pawnamehub.com/pet-name-generator/",
+    "category": "Pets / Animal Care",
+    "pricing": "Free",
+    "description": "Free pet name generator for dogs and cats with meanings, filters for breed, gender and style.",
+    "featured": false
+  },
+  {
     "name": "Pet OrangeStars",
     "url": "https://pet.leaforangestars.com/",
     "category": "Pets / Animal Care",
@@ -5673,4 +5681,4 @@
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
   }
-]
+    ]
